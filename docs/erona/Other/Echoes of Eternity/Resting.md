@@ -20,7 +20,15 @@ Short rests are modified by:
 
 ### Long Rests
 A couple days of rest. 
-Convert half your TOLL into stats / saves.
+Convert 1 TOLL into stats / saves.
 Resistance is restored fully.
 All injuries can be attempted to be healed using the appropriate tools, skills, or decoctions. 
 Disease can be healed using the appropriate medicine, decoctions, or seeing a Physicker. 
+
+### Carousing
+
+| Cost | Toll Converted |
+| ---- | -------------- |
+| 1d10 | 1              |
+| 2d10 | 2              |
+| etc  | etc            |

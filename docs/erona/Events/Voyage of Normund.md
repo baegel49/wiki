@@ -7,11 +7,12 @@ The invasions were only possible due to the large [[Cenerian]] fleet left behind
 ![](https://i.pinimg.com/1200x/df/eb/02/dfeb0268b5293d8b851692088a35f5b9.jpg)
 
 #### Campaign
-Normund began his campaign by pre-empting a second succession crisis and sending his topmost rivals to besiege northern [[Cenerian]] cities such as [[Koray]] and [[Enetia]]. [[Koray]] was quickly conquered, but a protracted siege at [[Enetia]] resulted in [[Normund]] sending a second wave towards the south, leaving a minimal force to continue the siege at [[Enetia]]. 
+Normund began his campaign by pre-empting a second succession crisis and sending his topmost rivals to besiege northern [[Cenerian]] cities such as [[Koray]] and [[Enetia]]. [[Koray]] was quickly conquered, but a protracted siege at [[Enetia]] resulted in [[Normund]] leading a second wave towards the south with, leaving a minimal force to continue the siege at [[Enetia]]. 
 
-The second wave found success at [[Essalon]] on the island of [[Gorgos]], which was used as a forward base for the remainder of the campaign and continues to be ruled by a [[Thalen]] vassal to this day. [[Normund]]'s assault was turned away at [[Asparon]], but his armies found success at [[Varanth]], [[Tanura]], and [[Oneos]], razing the latter two to the ground after weeks of looting. 
+The second wave found success at [[Essalon]] on the island of [[Gorgos]], which was used as a forward base for the remainder of the campaign and continues to be ruled by a [[Thalen]] vassal to this day. During the contested beach landings of the [[Essalon]] attack, [[Normund]] made a name for himself by fighting on the beach for four hours before the [[Sacred Band of Essalon]] arrived. Seeing his prowess, the unit joined the [[Thalen]] ranks. Hearing of their men's defection, the Archon of [[Essalon]] opened the gates to [[Normund]], who spared the city the fate of its successors. 
+[[Normund]]'s assault was turned away at [[Asparon]], but his armies found success at [[Varanth]], [[Tanura]], and [[Oneos]], razing the latter two to the ground after weeks of looting. 
 
 Only when [[Normund]]'s armies began threatening [[Movenna]] and [[Pallas]], and when [[Xeril's Conquests]] began in tandem, did the [[Crowning of Andros]] occur and peace negotiations began in earnest. 
 
 #### Outcome
-Normund achieved most of his objectives, with the exception of conquering [[Enetia]] and [[Asparon]]. The second succession crisis was pre-empted and his rivals quelled by gaining a large stake in the loot. He also achieved his religious objectives, allowing [[Thalen]] priests to be recognised by the [[Sect of Pyos]] in [[Movenna]]. 
+[[Normund]] achieved most of his objectives, with the exception of conquering [[Enetia]] and [[Asparon]]. The second succession crisis was pre-empted and his rivals quelled by gaining a large stake in the loot. He also achieved his religious objectives, allowing [[Thalen]] priests to be recognised by the [[Sect of Pyos]] in [[Movenna]]. 

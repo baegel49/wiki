@@ -1,0 +1,1 @@
+The [[Dawn's Companions]] are a crack heavy infantry unit drawn from the upper Seravon classes of  [[Pallas]], tasked with guarding [[Andros]]' person. They number around 100, though this varies. They are known for their use of phasonomic polearms, capable of shooting a beam of light at their opponents to soften them up before closing in for melee. 

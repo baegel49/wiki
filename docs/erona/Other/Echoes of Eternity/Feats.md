@@ -12,7 +12,7 @@ Never reveal yourself through sound of movement.
 #### Scrounger (Adept, Sage)
 Thrice per session, produce one item from the equipment with a worth of 100sp or less whenever you rest.
 #### Thick-Skinned (Cleric, Warrior)
-Permanent +2 AP.
+Permanent +1 AP.
 #### Tough
 +1 Max Wounds.
 #### Virtuous
